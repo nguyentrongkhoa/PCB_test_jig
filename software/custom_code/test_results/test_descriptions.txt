@@ -1,0 +1,10 @@
+1: battery charge + v_load for normal operation (battery not fully charged in the beginning)
+2:
+3: battery charge + v_load when battery almost empty (turbo mode)
+4: bat+ and v_chg for charging a completely empty battery
+5: bat+ and v_load for turbo operation (with the battery fully charged from test 4)
+6: bat+ and v_chg for charging a completely empty battery after test 5
+7: bat+ and v_load for normal operation (with the battery fully charged from test 6)
+8: bat+ and v_chg for complete charge
+9: bat+ and fan+ for turbo mode
+10: bat+ and v_chg when charging and turbo mode

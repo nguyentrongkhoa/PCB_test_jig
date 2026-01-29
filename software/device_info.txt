@@ -1,0 +1,182 @@
+WaveForms version: 3.24.2
+
+Device name: 
+
+Analog input information:
+	channels: 2
+	maximum buffer size: 16384
+	ADC resolution: 14 bits
+	range settable from 5.0V to 50.0V in 2 steps
+	offset settable from -25.0V to 25.0V in 16384 steps
+
+Analog output information:
+	channel 0:
+		node 0:
+			node type: carrier
+			maximum buffer size: 16384
+			amplitude settable from: 0.01V to 5.0V
+			offset settable from: -5.0V to 5.0V
+			frequency settable from: 1e-06Hz to 100000000.0Hz
+
+		node 1:
+			node type: FM
+			maximum buffer size: 2048
+			amplitude settable from: -200.0V to 200.0V
+			offset settable from: -200.0V to 200.0V
+			frequency settable from: 1e-06Hz to 100000000.0Hz
+
+		node 2:
+			node type: AM
+			maximum buffer size: 2048
+			amplitude settable from: -200.0V to 200.0V
+			offset settable from: -200.0V to 200.0V
+			frequency settable from: 1e-06Hz to 100000000.0Hz
+
+	channel 1:
+		node 0:
+			node type: carrier
+			maximum buffer size: 16384
+			amplitude settable from: 0.01V to 5.0V
+			offset settable from: -5.0V to 5.0V
+			frequency settable from: 1e-06Hz to 100000000.0Hz
+
+		node 1:
+			node type: FM
+			maximum buffer size: 2048
+			amplitude settable from: -200.0V to 200.0V
+			offset settable from: -200.0V to 200.0V
+			frequency settable from: 1e-06Hz to 100000000.0Hz
+
+		node 2:
+			node type: AM
+			maximum buffer size: 2048
+			amplitude settable from: -200.0V to 200.0V
+			offset settable from: -200.0V to 200.0V
+			frequency settable from: 1e-06Hz to 100000000.0Hz
+
+	channel 2:
+		node 0:
+			node type: carrier
+			maximum buffer size: 1024
+			amplitude settable from: 0.01V to 2.5V
+			offset settable from: 0.5V to 5.0V
+			frequency settable from: 1e-06Hz to 10.0Hz
+
+	channel 3:
+		node 0:
+			node type: carrier
+			maximum buffer size: 1024
+			amplitude settable from: 0.01V to 2.5V
+			offset settable from: -5.0V to -0.5V
+			frequency settable from: 1e-06Hz to 10.0Hz
+
+Analog IO information:
+	channel 0:
+		channel name: Positive Supply
+		channel label: V+
+		node 0:
+			node name: Enable
+			unit of measurement: 
+			settable from: 0.0 to 1.0 in 2 steps
+			readable between: 0.0 to 1.0 in 2 steps
+
+		node 1:
+			node name: Voltage
+			unit of measurement: V
+			settable from: 0.5 to 5.0 in 4500 steps
+			readable between: -16.0 to 16.0 in 1000 steps
+
+		node 2:
+			node name: Current
+			unit of measurement: A
+			settable from: 0.0 to 1.0 in 1 steps
+			readable between: 0.0 to 0.0 in 0 steps
+
+	channel 1:
+		channel name: Negative Supply
+		channel label: V-
+		node 0:
+			node name: Enable
+			unit of measurement: 
+			settable from: 0.0 to 1.0 in 2 steps
+			readable between: 0.0 to 1.0 in 2 steps
+
+		node 1:
+			node name: Voltage
+			unit of measurement: V
+			settable from: -5.0 to -0.5 in 4000 steps
+			readable between: -16.0 to 16.0 in 1000 steps
+
+		node 2:
+			node name: Current
+			unit of measurement: A
+			settable from: 0.0 to 1.0 in 1 steps
+			readable between: 0.0 to 0.0 in 0 steps
+
+	channel 2:
+		channel name: System Monitor
+		channel label: System
+		node 0:
+			node name: Temp
+			unit of measurement: C
+			settable from: 0.0 to 0.0 in 0 steps
+			readable between: -128.0 to 127.75 in 1024 steps
+
+		node 1:
+			node name: Die
+			unit of measurement: C
+			settable from: 0.0 to 0.0 in 0 steps
+			readable between: 0.0 to 100.0 in 1000 steps
+
+		node 2:
+			node name: VUSB
+			unit of measurement: V
+			settable from: 0.0 to 0.0 in 0 steps
+			readable between: 0.0 to 7.0 in 4096 steps
+
+		node 3:
+			node name: IUSB
+			unit of measurement: A
+			settable from: 0.0 to 0.0 in 0 steps
+			readable between: 0.0 to 3.1 in 4096 steps
+
+		node 4:
+			node name: VAUX
+			unit of measurement: V
+			settable from: 0.0 to 0.0 in 0 steps
+			readable between: 0.0 to 7.0 in 4096 steps
+
+		node 5:
+			node name: IAUX
+			unit of measurement: A
+			settable from: 0.0 to 0.0 in 0 steps
+			readable between: 0.0 to 3.1 in 4096 steps
+
+		node 6:
+			node name: VCC1
+			unit of measurement: V
+			settable from: 0.0 to 0.0 in 0 steps
+			readable between: 0.0 to 7.0 in 4096 steps
+
+		node 7:
+			node name: VCC2
+			unit of measurement: V
+			settable from: 0.0 to 0.0 in 0 steps
+			readable between: 0.0 to 7.0 in 4096 steps
+
+	channel 3:
+		channel name: Power Supply
+		channel label: V+-
+		node 0:
+			node name: Limit
+			unit of measurement: W
+			settable from: 0.0 to 15.2 in 8 steps
+			readable between: 0.0 to 15.2 in 8 steps
+
+Digital input information:
+	channels: 16
+	maximum buffer size: 16384
+
+Digital output information:
+	channels: 16
+	maximum buffer size: 2048
